@@ -47,7 +47,9 @@ details.mm summary::-webkit-details-marker{display:none}
 details.mm div{position:absolute;left:max(3vw,12px);right:max(3vw,12px);top:80px;background:#fff;border-radius:24px;padding:12px 24px;display:grid;box-shadow:0 30px 60px -20px #101B3540}
 details.mm div a{padding:14px 0;text-decoration:none;border-bottom:1px solid var(--line);font:700 18px Manrope,plain,sans-serif}
 details.mm div a:last-child{border:0}
-@media(max-width:940px){nav.m,header .btn{display:none}details.mm{display:block}}
+@media(max-width:940px){nav.m{display:none}details.mm{display:block}header .bar>.btn{order:1;margin-left:auto}details.mm{order:2;margin-left:0}header .bar{gap:8px}}
+@media(max-width:480px){header .bar{padding-left:16px}header .btn{padding:0 16px;font-size:15px}header .btn svg,header .btn .long{display:none}}
+@media(max-width:339px){header .bar>.btn{display:none}}
 
 /* hero */
 .hero{position:relative;padding:118px 0 56px;background:var(--ivory);overflow:hidden}
@@ -61,7 +63,7 @@ details.mm div a:last-child{border:0}
 .hero h1{font-size:clamp(34px,4.4vw,60px);letter-spacing:-.045em;line-height:1;margin-top:18px;max-width:12ch}
 .hero h1 .o{display:inline-block;position:relative}
 .hero .lead{margin-top:16px}
-.hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero .acts,.ih .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 
 /* search stage */
 .stage{width:100%}
