@@ -14,11 +14,8 @@
 <meta property="og:image" content="https://ritika5657.github.io/anorika-website/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="stylesheet" href="assets/site.css?v=b3d0e203">
-<script src="assets/gsap.min.js" defer></script>
-<script src="assets/ScrollTrigger.min.js" defer></script>
-<script src="assets/site.js?v=b3d0e203" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=1c899919">
+<script src="assets/site.js?v=1c899919" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -37,12 +34,12 @@
  <div class="wrap">
   <div class="tx0"><span class="eyebrow"><i></i>Contact Us</span><h1>Let’s Talk About Your <span class="o">Next Step.</span></h1><p class="lead">Have a project in mind, a requirement to discuss or a question about our services? <b>We’re here to help.</b></p></div>
  </div>
- <div class="slant" style="--op:50% 50%"><div class="ph"><img src="assets/contact.webp" srcset="assets/contact-s.webp 800w, assets/contact.webp 1500w" sizes="(max-width:900px) 50vw, 62vw" alt="" fetchpriority="high" width="1500" height="1000"></div><div class="jet" aria-hidden="true"><i></i><i></i><svg aria-hidden="true"><use href="assets/icons.svg#mark"/></svg></div></div>
+ <div class="slant" style="--op:50% 50%"><div class="ph"><img src="assets/art/call.svg" alt="" fetchpriority="high" width="1200" height="800"></div></div>
 </section>
 
-<section class="band" style="padding-block:0">
+<section class="band" style="padding-top:0">
  <div class="wrap"><div class="ct">
-  <form class="fm" id="message" action="mailto:hello@anorika.in" method="post" enctype="text/plain">
+  <form class="fm" id="message" action="mailto:anorikadigital@gmail.com" method="post" enctype="text/plain">
    <h2>Send Us a Message</h2>
    <label><span>Your Name <em>*</em></span><input name="Name" autocomplete="name" required></label>
    <label>Business / Organization<input name="Business" autocomplete="organization"></label>
@@ -56,8 +53,7 @@
   <div class="gc">
    <h2>Get in Touch</h2>
    <div class="gt">
-    <a href="mailto:hello@anorika.in"><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-mail"/></svg></span><span><b>Email Us</b><small>hello@anorika.in</small></span></a>
-    <div><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg></span><span><b>Call / WhatsApp</b><small>+91 XXXXX XXXXX</small></span></div>
+    <a href="mailto:anorikadigital@gmail.com"><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-mail"/></svg></span><span><b>Email Us</b><small>anorikadigital@gmail.com</small></span></a>
     <div><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg></span><span><b>Location</b><small>Delhi, India</small></span></div>
    </div>
    <div class="fast"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-clock"/></svg><div>We Usually Respond Within<b>24 Hours</b></div></div>
@@ -65,13 +61,6 @@
  </div></div>
 </section>
 
-<section class="band">
- <div class="wrap"><div class="cb rv">
-  <img src="assets/band.webp" srcset="assets/band-s.webp 1300w, assets/band.webp 2000w" sizes="(max-width:760px) 600px, 1100px" alt="" loading="lazy" width="2000" height="600">
-  <h2>Prefer a Quick<br><span class="o">Conversation?</span></h2><p>Chat with us on WhatsApp for a faster response.</p>
-  <div class="acts"><a class="btn b-l" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg>Chat on WhatsApp</a></div>
- </div></div>
-</section>
 </main>
 
 <footer class="end sm">
@@ -80,10 +69,10 @@
    <div><a class="logo" href="index.html"><svg aria-hidden="true"><use href="assets/icons.svg#markw"/></svg><span><b>ANORIKA</b> <small>DIGITAL SOLUTIONS</small></span></a><p class="ek">Ek kadam upar.</p></div>
    <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
    <div><h3>Our Services</h3><ul><li><a href="services.html#digital">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li></ul></div>
-   <div><h3>Get in Touch</h3><ul><li><a href="mailto:hello@anorika.in">hello@anorika.in</a></li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
+   <div><h3>Get in Touch</h3><ul><li><a href="mailto:anorikadigital@gmail.com">anorikadigital@gmail.com</a></li><li>Delhi, India</li></ul></div>
   </div>
   <div class="wm" aria-hidden="true">ANORIKA</div>
-  <div class="bt2"><span>© 2026 Anorika Digital Solutions</span><span>Photos: Unsplash</span></div>
+  <div class="bt2"><span>© 2026 Anorika Digital Solutions</span></div>
  </div>
 </footer>
 
@@ -93,8 +82,11 @@ document.getElementById('message').addEventListener('submit',e=>{
  e.preventDefault();
  const d=[...new FormData(e.target)].filter(([,v])=>v.trim());
  const v=Object.fromEntries(d);
- location.href='mailto:hello@anorika.in?subject='+encodeURIComponent(`${v.Service} - ${v.Name}`)+'&body='+encodeURIComponent(d.map(([k,x])=>`${k}: ${x}`).join('\r\n'));
- document.getElementById('sent').textContent='Your email app should now be open with this message. Press send there to reach us. If nothing opened, write to hello@anorika.in.';
+ const to='anorikadigital@gmail.com',subject=encodeURIComponent(`${v.Service} - ${v.Name}`),body=encodeURIComponent(d.map(([k,x])=>`${k}: ${x}`).join('\r\n'));
+ const sent=document.getElementById('sent');
+ sent.innerHTML='Your email app should now be open with this message. Press send there to reach us. Nothing opened? <a target="_blank" rel="noopener">Send it with Gmail</a>.';
+ sent.querySelector('a').href=`https://mail.google.com/mail/?view=cm&to=${to}&su=${subject}&body=${body}`;
+ location.href=`mailto:${to}?subject=${subject}&body=${body}`;
 });
 </script>
 </body>
