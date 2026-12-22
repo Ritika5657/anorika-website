@@ -20,22 +20,36 @@ document.querySelectorAll('[data-stages]').forEach(list=>{
  if(!calm)seen.observe(box);
 });
 
-// The logo's rocket flies a line on the page: the line is drawn up to the rocket, and each marker wakes up as it passes.
-function climb({svg,rocket,marks,trigger,end}){
- const path=svg.querySelector('path[data-line]'),vb=svg.viewBox.baseVal,len=path.getTotalLength(),at={p:end};
- const draw=()=>{
-  const w=svg.clientWidth,h=svg.clientHeight,a=path.getPointAtLength(at.p*len),b=path.getPointAtLength(Math.max(0,at.p-.02)*len);
-  const x=a.x/vb.width,sx=w/vb.width,sy=h/vb.height;
-  svg.style.clipPath=`inset(-60px ${100-x*100}% 0 -10px)`;
-  const turn=Math.atan2((a.y-b.y)*sy,(a.x-b.x)*sx);
-  // sits just ahead of the line; the mark itself points 53 degrees above horizontal
-  gsap.set(rocket,{x:Math.min(a.x*sx+Math.cos(turn)*18,w-20),y:a.y*sy+Math.sin(turn)*18,rotation:53+turn*180/Math.PI});
-  marks.forEach(m=>m.els.forEach(e=>e.classList.toggle('wait',x<m.x)));
+// The climb: scrolling flies the logo's rocket up the trail, and a step card sends it to that step. Without this the trail is simply drawn complete.
+function peak(box){
+ const one=s=>box.querySelector(s),all=s=>[...box.querySelectorAll(s)],svg=one('.trail'),way=one('.way'),cards=all('.s3'),dots=all('circle'),ties=all('.ties path');
+ const stops=JSON.parse(svg.dataset.stops),len=way.getTotalLength(),at=v=>way.getPointAtLength(len*Math.min(Math.max(v,0),1));
+ let u=calm?1:0,goal=u,hold=null,size=1;
+ const paint=()=>{
+  const p=at(u),a=at(u-.015),b=at(u+.015),level=Math.min(Math.max((1-u)/.07,0),1); // it noses along the trail and straightens up at the top
+  one('.ship').setAttribute('transform',`translate(${p.x} ${p.y}) rotate(${(53-Math.atan2(a.y-b.y,b.x-a.x)*180/Math.PI)*level}) scale(${size})`);
+  one('.done').style.strokeDasharray=`${len*u} ${len*2}`;
+  [cards,dots].forEach(l=>l.forEach((e,i)=>e.classList.toggle('wait',u<stops[i]-.012)));
  };
- gsap.set(rocket,{left:0,top:0,right:'auto',bottom:'auto',xPercent:-50,yPercent:-50});
- gsap.fromTo(at,{p:.02},{p:end,ease:'none',onUpdate:draw,scrollTrigger:{trigger,start:'top 78%',end:'center 48%',scrub:.6,onRefresh:draw}});
- draw();
- return()=>{svg.style.clipPath='';marks.forEach(m=>m.els.forEach(e=>e.classList.remove('wait')))};
+ new ResizeObserver(()=>{
+  const o=svg.getBoundingClientRect();
+  size=(o.width>900?.76:.52)/svg.getScreenCTM().a; // same size on screen whatever the photo is scaled to
+  ties.forEach((t,i)=>{
+   const c=cards[i].getBoundingClientRect(),d=dots[i].getBoundingClientRect(),x=(d.left+d.right)/2-o.left,y=(d.top+d.bottom)/2-o.top;
+   t.setAttribute('d',`M${(c.right<d.left?c.right:c.left)-o.left} ${Math.min(Math.max(y,c.top-o.top+26),c.bottom-o.top-26)}L${x} ${y}`);
+  });
+  paint();
+ }).observe(svg);
+ if(calm)return;
+ const frame=(t,ms)=>{const to=hold??goal;if(Math.abs(to-u)>.0005){u+=(to-u)*(1-Math.exp(-ms/260));paint()}};
+ const st=ScrollTrigger.create({trigger:box,start:'top 62%',end:'center 55%',onUpdate:s=>{goal=s.progress;hold=null}});
+ goal=st.progress;
+ new IntersectionObserver(([v])=>gsap.ticker[v.isIntersecting?'add':'remove'](frame)).observe(svg);
+ cards.forEach((c,i)=>{
+  c.addEventListener('pointerenter',v=>{if(v.pointerType==='mouse')hold=stops[i]});
+  c.addEventListener('pointerleave',v=>{if(v.pointerType==='mouse')hold=null});
+  c.addEventListener('click',()=>hold=stops[i]);
+ });
 }
 
 if(window.gsap&&window.ScrollTrigger){
@@ -43,22 +57,12 @@ if(window.gsap&&window.ScrollTrigger){
  const mm=gsap.matchMedia(),ok='(prefers-reduced-motion: no-preference)';
  mm.add(ok,()=>{
   // page opener: the rocket keeps climbing as you scroll away
-  if(document.querySelector('.jet'))gsap.to('.jet',{'--lift':'240px',ease:'none',scrollTrigger:{trigger:'.ih',start:'top top',end:'bottom top',scrub:.5}});
-  const graph=document.querySelector('.graph');
-  let undo;
-  if(graph){
-   const dots=[...graph.querySelectorAll('.dot')],cards=[...document.querySelectorAll('.s3')];
-   undo=climb({svg:graph.querySelector('svg'),rocket:graph.querySelector('.rk2'),trigger:graph,end:.975,marks:dots.map((d,i)=>({x:parseFloat(d.style.left)/100,els:[d,cards[i]]}))});
-  }
+  if(document.querySelector('.jet'))gsap.to('.jet',{'--lift':innerWidth<900?'100px':'240px',ease:'none',scrollTrigger:{trigger:'.ih',start:'top top',end:'bottom top',scrub:.5}});
   // sections rise in once; anything already on screen is left alone
   const below=[...document.querySelectorAll('.rv,.sc,.val,.wc,.do>a')].filter(e=>e.getBoundingClientRect().top>innerHeight*.9);
   gsap.set(below,{opacity:0,y:28});
   ScrollTrigger.batch(below,{start:'top 90%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:.7,stagger:.07,ease:'power3.out',clearProps:'opacity,transform'})});
-  return undo;
  });
- mm.add(ok+' and (min-width: 901px)',()=>{
-  const way=document.querySelector('.trail .way');
-  if(way)return climb({svg:way.querySelector('.rt'),rocket:way.querySelector('.rk'),trigger:'.trail',end:.99,marks:[...document.querySelectorAll('.trail li:not(.way)')].map((e,i)=>({x:.125+i*.25,els:[e]}))});
- });
+ document.querySelectorAll('.peak').forEach(peak);
  addEventListener('load',()=>ScrollTrigger.refresh());
 }
