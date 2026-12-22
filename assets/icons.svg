@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg">
- <symbol id="mark" viewBox="-356 -4 362 460"><g transform="rotate(30)"><path d="M0 0 158 430H70L42 344H-42L-70 430H-158zM0 138 32 270H-32z" fill="#101B35" fill-rule="evenodd"/><path d="M-34 372H34L0 520z" fill="#F28C28"/></g></symbol>
- <symbol id="markw" viewBox="-356 -4 362 460"><g transform="rotate(30)"><path d="M0 0 158 430H70L42 344H-42L-70 430H-158zM0 138 32 270H-32z" fill="#fff" fill-rule="evenodd"/><path d="M-34 372H34L0 520z" fill="#F28C28"/></g></symbol>
+ <symbol id="mark" viewBox="-408 -6 414 506"><g transform="rotate(36)"><path d="M0 0 160 430H66L46 372H-46L-66 430H-160zM0 150 44 298H-44z" fill="#101B35" fill-rule="evenodd"/><path d="M-40 396H40L0 560z" fill="#F28C28"/><path d="M78 452H146L112 530zM-78 452H-146L-112 530z" fill="#8AB6E8"/></g></symbol>
+ <symbol id="markw" viewBox="-408 -6 414 506"><g transform="rotate(36)"><path d="M0 0 160 430H66L46 372H-46L-66 430H-160zM0 150 44 298H-44z" fill="#fff" fill-rule="evenodd"/><path d="M-40 396H40L0 560z" fill="#F28C28"/><path d="M78 452H146L112 530zM-78 452H-146L-112 530z" fill="#8AB6E8"/></g></symbol>
  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
  <symbol id="i-head" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></symbol>

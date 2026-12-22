@@ -34,7 +34,7 @@ h1,h2{text-wrap:balance}h3,p{text-wrap:pretty}
 header{position:fixed;top:16px;left:0;right:0;z-index:50;padding-inline:max(3vw,12px)}
 header .bar{max-width:1240px;margin:auto;display:flex;align-items:center;gap:24px;height:68px;padding:0 10px 0 22px;border-radius:999px;background:#fffffffa;backdrop-filter:blur(16px) saturate(1.4);border:1px solid #ffffff;box-shadow:0 10px 40px -20px #101B3540,0 0 0 1px #101B350d}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo svg{width:36px;height:42px}
+.logo svg{width:38px;height:46px}
 .logo b{display:block;font:800 19px/1 Manrope,plain,sans-serif;letter-spacing:.04em}
 .logo small{display:block;font:700 10px/1.4 Manrope,plain,sans-serif;color:#B35A00;letter-spacing:.08em}.end .logo small{color:var(--orange)}
 nav.m{display:flex;gap:6px;margin-left:auto}
@@ -404,7 +404,7 @@ header{view-transition-name:site-header}
 
 /* about */
 .wall{height:clamp(300px,31vw,420px);border-radius:30px;background:radial-gradient(#ffffff14 1px,transparent 1.4px) 0 0/26px 26px,var(--navy);display:grid;place-items:center}
-.wall svg{width:170px;height:216px}
+.wall svg{width:180px;height:220px}
 .story{font:700 clamp(21px,2.15vw,30px)/1.32 Manrope,plain,sans-serif;letter-spacing:-.028em;margin-top:18px}
 .story+.story{font:400 17px/1.65 Inter,plain,sans-serif;letter-spacing:0;color:#3a4558}
 @supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
