@@ -197,8 +197,8 @@ details.mm div a:last-child{border:0}
 /* who: photo strip */
 .wg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:28px}
 .wc{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4;color:#fff;display:flex;align-items:flex-end;padding:16px;isolation:isolate;background:var(--navy)}
-.wc img{position:absolute;inset:0;width:100%;height:80%;object-fit:cover;z-index:-2;transition:transform .7s var(--ease)}
-.wc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--navy) 24%,#101B3500 56%)}
+.wc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s var(--ease)}
+.wc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#101B35f2 6%,#101B3500 62%)}
 .wc::after{content:"";position:absolute;left:16px;right:16px;bottom:0;height:4px;border-radius:4px 4px 0 0;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
 .wc:hover img{transform:scale(1.08)}.wc:hover::after{transform:scaleX(1)}
 .wc b{display:block;font:800 16px/1.15 Manrope,plain,sans-serif;letter-spacing:-.01em}
