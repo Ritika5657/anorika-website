@@ -26,5 +26,5 @@ if(!calm){
   rise.unobserve(t);t.style.opacity='';
   t.animate([{opacity:0,translate:'0 28px'},{opacity:1,translate:'0 0'}],{duration:700,delay:i*70,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});
  }));
- document.querySelectorAll('.rv,.sc,.val,.wc,.do>a').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight*.9){e.style.opacity=0;rise.observe(e)}});
+ document.querySelectorAll('.rv,.sc,.wc').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight*.9){e.style.opacity=0;rise.observe(e)}});
 }
