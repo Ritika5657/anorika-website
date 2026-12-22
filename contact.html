@@ -5,14 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact Us | Anorika Digital Solutions</title>
 <meta name="description" content="Have a project in mind, a requirement to discuss or a question about our services? We’re here to help.">
+<meta name="theme-color" content="#FAF8F3">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=e192f6c7">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=16018efe">
+<script src="assets/gsap.min.js" defer></script>
+<script src="assets/ScrollTrigger.min.js" defer></script>
+<script src="assets/site.js?v=16018efe" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header>
  <div class="bar">
   <a class="logo" href="index.html" aria-label="Anorika Digital Solutions, home"><svg aria-hidden="true"><use href="assets/icons.svg#mark"/></svg><span><b>ANORIKA</b><small>DIGITAL SOLUTIONS</small></span></a>
@@ -23,7 +28,7 @@
  </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="ih up0">
  <div class="wrap">
   <div class="tx0"><span class="eyebrow"><i></i>Contact Us</span><h1>Let’s Talk About Your <span class="o">Next Step.</span></h1><p class="lead">Have a project in mind, a requirement to discuss or a question about our services? <b>We’re here to help.</b></p></div>
@@ -37,7 +42,7 @@
    <h2>Send Us a Message</h2>
    <label><span>Your Name <em>*</em></span><input name="Name" autocomplete="name" required></label>
    <label>Business / Organization<input name="Business" autocomplete="organization"></label>
-   <label><span>Email Address <em>*</em></span><input name="Email" type="email" autocomplete="email" required></label>
+   <label><span>Email Address <em>*</em></span><input name="Email" type="email" autocomplete="email" inputmode="email" spellcheck="false" required></label>
    <label>Phone Number<input name="Phone" type="tel" autocomplete="tel"></label>
    <label class="w"><span>Service of Interest <em>*</em></span><select name="Service" required><option value="">Select a service</option><optgroup label="Digital Solutions"><option>Business &amp; Portfolio Websites</option><option>Product Catalogues &amp; Digital Brochures</option><option>Branding &amp; Visual Identity</option><option>Social Media Setup &amp; Growth Support</option><option>Presentations &amp; Pitch Decks</option><option>Website Care &amp; Updates</option></optgroup><optgroup label="GeM &amp; Tender Support"><option>GeM Registration &amp; Profile Setup</option><option>Tender Discovery &amp; Shortlisting</option><option>Eligibility &amp; Documentation Support</option><option>Bid Preparation &amp; Submission</option><option>Post-Bid &amp; Compliance Assistance</option></optgroup></select></label>
    <label class="w"><span>Tell us about your requirement <em>*</em></span><textarea name="Requirement" required></textarea></label>
@@ -69,9 +74,9 @@
  <div class="wrap">
   <div class="fl2">
    <div><a class="logo" href="index.html"><svg aria-hidden="true"><use href="assets/icons.svg#markw"/></svg><span><b>ANORIKA</b><small>DIGITAL SOLUTIONS</small></span></a><p class="ek">Ek kadam upar.</p></div>
-   <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-   <div><h4>Our Services</h4><ul><li><a href="services.html#digital">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li></ul></div>
-   <div><h4>Get in Touch</h4><ul><li><a href="mailto:hello@anorika.in">hello@anorika.in</a></li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
+   <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><h3>Our Services</h3><ul><li><a href="services.html#digital">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li></ul></div>
+   <div><h3>Get in Touch</h3><ul><li><a href="mailto:hello@anorika.in">hello@anorika.in</a></li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
   </div>
   <div class="wm" aria-hidden="true">ANORIKA</div>
   <div class="bt2"><span>© 2026 Anorika Digital Solutions</span><span>Photos: Unsplash</span></div>

@@ -5,14 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Us | Anorika Digital Solutions</title>
 <meta name="description" content="Anorika Solutions helps businesses, professionals and emerging brands build a strong presence, discover opportunities and move forward with confidence.">
+<meta name="theme-color" content="#FAF8F3">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=e192f6c7">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=16018efe">
+<script src="assets/gsap.min.js" defer></script>
+<script src="assets/ScrollTrigger.min.js" defer></script>
+<script src="assets/site.js?v=16018efe" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header>
  <div class="bar">
   <a class="logo" href="index.html" aria-label="Anorika Digital Solutions, home"><svg aria-hidden="true"><use href="assets/icons.svg#mark"/></svg><span><b>ANORIKA</b><small>DIGITAL SOLUTIONS</small></span></a>
@@ -23,7 +28,7 @@
  </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 <section class="ih">
  <div class="wrap">
   <div class="tx0"><span class="eyebrow"><i></i>About Us</span><h1>More Than a Service Provider. <span class="o">A Partner in Your Growth.</span></h1><p class="lead">Anorika Solutions helps businesses, professionals and emerging brands build a strong presence, discover opportunities and move forward with confidence.</p></div>
@@ -42,8 +47,8 @@
  <div class="wrap">
   <div class="sh rv"><h2>What We Do</h2><p class="lead">We combine digital presence with opportunity support to help you grow, compete and reach the right audience.</p></div>
   <div class="do">
-   <a href="services.html#digital"><div class="t"><span class="ico sky"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-laptop"/></svg></span><h3>Digital Solutions</h3><p>Build, position and grow your presence online.</p></div><div class="sv" aria-hidden="true"><div class="v-web"><div><img src="https://images.unsplash.com/photo-1764728698863-e0d361497a1f?w=500&q=80&auto=format&fit=crop" alt="" loading="lazy"><svg aria-hidden="true"><use href="assets/icons.svg#markw"/></svg><i></i><i></i><i></i></div></div></div></a>
-   <a class="g" href="services.html#gem"><div class="t"><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-layers"/></svg></span><h3>GeM &amp; Tender Support</h3><p>Navigate government opportunities with the right guidance.</p></div><div class="sv" aria-hidden="true"><div class="mini"><div class="gr" style="--i:0"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>GST certificate</div><div class="gr" style="--i:1"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Turnover proof</div><div class="gr" style="--i:2"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Technical bid</div><div class="gr" style="--i:3"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Price bid</div></div></div></a>
+   <a href="services.html#digital"><div class="t"><h3>Digital Solutions</h3><p>Build, position and grow your presence online.</p></div><div class="sv" aria-hidden="true"><div class="v-web"><div class="ch0"><i></i><i></i><i></i></div><div class="pg"><img src="https://images.unsplash.com/photo-1658211312038-4293c7bdd37e?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy"><div class="nv0"><svg class="dz" viewBox="0 0 24 28"><path d="M3 27V11a9 9 0 0 1 18 0v16M8 27V12a4 4 0 0 1 8 0v15M1 27h22"/></svg><strong>Dehleez</strong><span>Chairs</span><span>Tables</span><span>Contact</span></div><strong class="hd0">Chairs made to be<br>handed down</strong><span class="cta0">See the range</span></div><div class="th0"><img src="https://images.unsplash.com/photo-1765663241884-ebd171bdda1d?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1749476101600-90b2eb7efa89?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1786953835509-950e265ed7c8?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"></div></div></div></a>
+   <a class="g" href="services.html#gem"><div class="t"><h3>GeM &amp; Tender Support</h3><p>Navigate government opportunities with the right guidance.</p></div><div class="sv" aria-hidden="true"><div class="v-care"><strong>Bid checklist</strong><div class="gr" style="--i:0"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>GST certificate</div><div class="gr" style="--i:1"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Turnover proof</div><div class="gr" style="--i:2"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Technical bid</div><div class="gr" style="--i:3"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Price bid</div></div></div></a>
   </div>
  </div>
 </section>
@@ -71,9 +76,9 @@
  <div class="wrap">
   <div class="fl2">
    <div><a class="logo" href="index.html"><svg aria-hidden="true"><use href="assets/icons.svg#markw"/></svg><span><b>ANORIKA</b><small>DIGITAL SOLUTIONS</small></span></a><p class="ek">Ek kadam upar.</p></div>
-   <div><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-   <div><h4>Our Services</h4><ul><li><a href="services.html#digital">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li></ul></div>
-   <div><h4>Get in Touch</h4><ul><li><a href="mailto:hello@anorika.in">hello@anorika.in</a></li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
+   <div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><h3>Our Services</h3><ul><li><a href="services.html#digital">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li></ul></div>
+   <div><h3>Get in Touch</h3><ul><li><a href="mailto:hello@anorika.in">hello@anorika.in</a></li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
   </div>
   <div class="wm" aria-hidden="true">ANORIKA</div>
   <div class="bt2"><span>© 2026 Anorika Digital Solutions</span><span>Photos: Unsplash</span></div>

@@ -5,47 +5,52 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anorika Digital Solutions</title>
 <meta name="description" content="Websites, digital branding and GeM & tender support for manufacturers, MSMEs, startups and professionals. Ek kadam upar.">
+<meta name="theme-color" content="#FAF8F3">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=e192f6c7">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=16018efe">
+<script src="assets/gsap.min.js" defer></script>
+<script src="assets/ScrollTrigger.min.js" defer></script>
+<script src="assets/site.js?v=16018efe" defer></script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 <header>
  <div class="bar">
   <a class="logo" href="#top" aria-label="Anorika Digital Solutions, home"><svg aria-hidden="true"><use href="assets/icons.svg#mark"/></svg><span><b>ANORIKA</b><small>DIGITAL SOLUTIONS</small></span></a>
   <nav class="m" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="approach.html">Our Approach</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-  <a class="btn b-n" href="contact.html">Get a Quote <svg class="i"><use href="assets/icons.svg#i-arrow"/></svg></a>
+  <a class="btn b-n" href="contact.html">Get a Quote <svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></a>
   <details class="mm"><summary aria-label="Menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 8h16M4 16h10"/></svg></summary>
    <div><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="approach.html">Our Approach</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></details>
  </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 <section class="hero">
  <div class="wrap">
   <div>
-  <span class="pill"><b>New</b>Websites, branding &amp; GeM support</span>
+  <span class="eyebrow"><i></i>Websites, branding &amp; GeM support</span>
   <h1>Someone searched for you online. <span class="o">Did you show up?</span></h1>
   <p class="lead">Websites, digital branding and practical business support. Built around your next step.</p>
-  <div class="acts"><a class="btn b-n" href="services.html">Explore Services <svg class="i"><use href="assets/icons.svg#i-arrow"/></svg></a><a class="btn b-g" href="contact.html">Get a Quote</a></div>
+  <div class="acts"><a class="btn b-n" href="services.html">Explore Services <svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></a><a class="btn b-g" href="contact.html">Get a Quote</a></div>
   </div>
   <div class="stage">
    <form class="sb typing" id="sb" role="search" onsubmit="return false">
     <svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg>
     <label class="sr" for="q">Search for a business</label>
     <input id="q" autocomplete="off" spellcheck="false"><i class="car" aria-hidden="true"></i>
-    <button type="submit" id="go"><svg class="i"><use href="assets/icons.svg#i-search"/></svg><span>Search</span></button>
+    <button type="submit" id="go"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg><span>Search</span></button>
    </form>
-   <div class="result" id="res" aria-live="polite">
+   <div class="result" id="res">
     <div class="rl">
-     <span class="top"><svg class="i" style="width:14px;height:14px"><use href="assets/icons.svg#i-zap"/></svg>Top result</span>
+     <span class="top"><svg class="i" aria-hidden="true" style="width:14px;height:14px"><use href="assets/icons.svg#i-zap"/></svg>Top result</span>
      <div class="site"><span class="fav" id="fav">S</span><div><b id="rn">Sharma Kirana Store</b><span id="ru">sharmakirana.in</span></div></div>
-     <h3 id="rt">Sharma Kirana Store — Official Website</h3>
+     <p class="rt" id="rt">Sharma Kirana Store — Official Website</p>
      <p id="rd">Open till 10 pm · Home delivery · Order on WhatsApp.</p>
-     <div class="links"><span><svg class="i"><use href="assets/icons.svg#i-phone"/></svg>Call</span><span><svg class="i"><use href="assets/icons.svg#i-pin"/></svg>Directions</span><span class="w"><svg class="i"><use href="assets/icons.svg#i-chat"/></svg>WhatsApp</span></div>
+     <div class="links"><span><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg>Call</span><span><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg>Directions</span><span class="w"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg>WhatsApp</span></div>
     </div>
     <div class="prev" aria-hidden="true"><img id="ri" alt="">
      <div class="pn"><b id="pb">SHARMA KIRANA</b><span>Products</span><span>About</span><span>Contact</span></div>
@@ -60,18 +65,17 @@
 
 <section class="prom" aria-label="Our promises">
  <div class="wrap">
-  <div class="pr rv"><span><svg class="i"><use href="assets/icons.svg#i-doc"/></svg></span><div><b>Clear written quotes</b><small>Know the price before we start.</small></div></div>
-  <div class="pr rv"><span><svg class="i"><use href="assets/icons.svg#i-head"/></svg></span><div><b>Personal support</b><small>A real person, not a ticket number.</small></div></div>
-  <div class="pr rv"><span><svg class="i"><use href="assets/icons.svg#i-shield"/></svg></span><div><b>Your accounts stay yours</b><small>Domain, logins and files in your name.</small></div></div>
-  <div class="pr rv"><span><svg class="i"><use href="assets/icons.svg#i-zap"/></svg></span><div><b>Practical, result-oriented</b><small>Work that brings real enquiries.</small></div></div>
+  <div class="pr rv"><b>Clear written quotes</b><small>Know the price before we start.</small></div>
+  <div class="pr rv"><b>Personal support</b><small>A real person, not a ticket number.</small></div>
+  <div class="pr rv"><b>Your accounts stay yours</b><small>Domain, logins and files in your name.</small></div>
+  <div class="pr rv"><b>Practical, result-oriented</b><small>Work that brings real enquiries.</small></div>
  </div>
 </section>
 
 <section class="ba band">
  <div class="wrap">
   <div class="rv">
-   <span class="eyebrow"><i></i>Before &amp; after</span>
-   <h2 style="margin-top:12px">Same business.<br><span class="o">Better first impression.</span></h2>
+   <h2>Same business,<br>better first impression</h2>
    <ol class="ann" id="ann">
     <li data-n="1"><span>1</span><div><b>A headline that says what you do</b><small>Visitors understand your business in three seconds.</small></div></li>
     <li data-n="2"><span>2</span><div><b>One tap to request a quote</b><small>On every page, on every phone.</small></div></li>
@@ -79,44 +83,43 @@
    </ol>
   </div>
   <div class="duo2 rv" aria-hidden="true">
-   <div class="win w-b">
+   <div class="win w-b" aria-hidden="true">
     <div class="ch"><i></i><i></i><i></i><em>free-site-builder.com/precision123</em></div>
     <div class="bd"><img src="https://images.unsplash.com/photo-1769147339214-076740872485?w=500&q=40&auto=format&fit=crop" alt=""><div><h5>Our Products</h5><ul><li>Flanges</li><li>Valves</li><li>Fittings</li><li>Custom Parts</li></ul><div class="wa">● WhatsApp for rates</div></div></div>
     <span class="tagx">Before</span>
    </div>
-   <div class="win w-a">
+   <div class="win w-a" aria-hidden="true">
     <div class="ch"><i style="background:#ff6b5f"></i><i style="background:#ffbd2e"></i><i style="background:#28c940"></i><em>precisionworks.in</em></div>
     <div class="site2">
      <img src="https://images.unsplash.com/photo-1769147339214-076740872485?w=1200&q=80&auto=format&fit=crop" alt="">
      <div class="nv"><b>PRECISION WORKS</b><span>Products</span><span>Capabilities</span><span>Contact</span><span class="q">Request a Quote</span></div>
-     <div class="hx"><h5>Precision components for every industry</h5><p>Flanges, valves and custom parts, made to drawing.</p><span class="cta2">Request a Quote →</span></div>
-     <div class="tr"><span>Made to drawing</span><span>On-time delivery</span><span>Pan-India supply</span></div>
+     <div class="hx"><span class="pin" data-n="1">1</span><h5>Precision components for every industry</h5><p>Flanges, valves and custom parts, made to drawing.</p><span class="cta2">Request a Quote →</span><span class="pin" data-n="2">2</span></div>
+     <div class="tr"><i class="pin" data-n="3" style="font-style:normal">3</i><span>Made to drawing</span><span>On-time delivery</span><span>Pan-India supply</span></div>
     </div>
     <span class="tagx">After</span>
-    <span class="pin" data-n="1" style="left:10px;top:40%">1</span>
-    <span class="pin" data-n="2" style="right:2%;top:62px">2</span>
-    <span class="pin" data-n="3" style="left:46%;bottom:7%">3</span>
-   </div>
+       </div>
   </div>
  </div>
 </section>
 
 <section class="svc band" id="services">
  <div class="wrap">
-  <div class="sh rv"><div><span class="eyebrow"><i></i>Services</span><h2 style="margin-top:12px">Two ways to <span class="o">move forward.</span></h2></div><p class="lead">Grow how customers find you, or open the door to government buyers. Or both.</p></div>
+  <div class="sh rv"><div><h2>Two ways to move forward</h2></div><p class="lead">Grow how customers find you, or open the door to government buyers. Or both.</p></div>
   <div class="duo">
    <article class="card rv">
     <span class="tg">For every business</span>
     <h3>Digital Solutions</h3>
     <p>Build your online presence, strengthen your brand and reach more customers.</p>
-    <div class="tiles" id="dl"></div>
+    <!--work--><div class="stg" id="work"><div class="sv on" aria-hidden="true"><div class="v-web"><div class="ch0"><i></i><i></i><i></i></div><div class="pg"><img src="https://images.unsplash.com/photo-1658211312038-4293c7bdd37e?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy"><div class="nv0"><svg class="dz" viewBox="0 0 24 28"><path d="M3 27V11a9 9 0 0 1 18 0v16M8 27V12a4 4 0 0 1 8 0v15M1 27h22"/></svg><strong>Dehleez</strong><span>Chairs</span><span>Tables</span><span>Contact</span></div><strong class="hd0">Chairs made to be<br>handed down</strong><span class="cta0">See the range</span></div><div class="th0"><img src="https://images.unsplash.com/photo-1765663241884-ebd171bdda1d?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1749476101600-90b2eb7efa89?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1786953835509-950e265ed7c8?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"></div></div></div><div class="sv" aria-hidden="true"><div class="v-book"><div><img src="https://images.unsplash.com/photo-1771795638711-4f67ddbfc3b9?w=400&q=80&auto=format&fit=crop" alt="" loading="lazy"></div><div><strong>Living room</strong><ul><li><img src="https://images.unsplash.com/photo-1765663241884-ebd171bdda1d?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy">Cane sofa</li><li><img src="https://images.unsplash.com/photo-1749476101600-90b2eb7efa89?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy">Round table</li><li><img src="https://images.unsplash.com/photo-1786953835509-950e265ed7c8?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy">Tall chest</li><li><img src="https://images.unsplash.com/photo-1658211312038-4293c7bdd37e?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy">Cane chair</li></ul></div></div></div><div class="sv" aria-hidden="true"><div class="v-goo"><div class="q0"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-search"/></svg>furniture maker near me</div><div class="r0"><img src="https://images.unsplash.com/photo-1658211312038-4293c7bdd37e?w=300&q=80&auto=format&fit=crop" alt="" loading="lazy"><div><strong>Dehleez Furniture</strong><span>Furniture maker, open till 8 pm</span><p><i><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-phone"/></svg>Call</i><i><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg>Directions</i></p></div></div></div></div><div class="sv" aria-hidden="true"><div class="v-soc"><div class="hd1"><span class="av"><svg class="dz" viewBox="0 0 24 28"><path d="M3 27V11a9 9 0 0 1 18 0v16M8 27V12a4 4 0 0 1 8 0v15M1 27h22"/></svg></span><span><strong>Dehleez</strong>Handmade furniture</span></div><div class="gd"><img src="https://images.unsplash.com/photo-1658211312038-4293c7bdd37e?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1659930087003-2d64e33181f7?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1749476101600-90b2eb7efa89?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1765663241884-ebd171bdda1d?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1790343434182-872b9d1539c3?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1544691560-fc2053d97726?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1771795638711-4f67ddbfc3b9?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1786953835509-950e265ed7c8?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"><img src="https://images.unsplash.com/photo-1658211312038-4293c7bdd37e?w=240&q=80&auto=format&fit=crop" alt="" loading="lazy"></div></div></div><div class="sv" aria-hidden="true"><div class="v-deck"><div><p><svg class="dz" viewBox="0 0 24 28"><path d="M3 27V11a9 9 0 0 1 18 0v16M8 27V12a4 4 0 0 1 8 0v15M1 27h22"/></svg><strong>Office range</strong>Desks, chairs and storage for dealers and architects</p><img src="https://images.unsplash.com/photo-1544691560-fc2053d97726?w=500&q=80&auto=format&fit=crop" alt="" loading="lazy"></div></div></div><div class="sv" aria-hidden="true"><div class="v-care"><strong>This month on your website</strong><div class="gr" style="--i:0"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>New product photos<u>Added</u></div><div class="gr" style="--i:1"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Diwali offer banner<u>Live</u></div><div class="gr" style="--i:2"><b><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-check"/></svg></b>Website backup<u>Done</u></div></div></div></div>
+    <div class="tiles" data-stages="work"><button type="button" class="tl on" aria-pressed="true"><b>Websites</b><small>Fast, mobile-first sites</small></button><button type="button" class="tl" aria-pressed="false"><b>Catalogues &amp; Product Profiles</b><small>Share in one tap</small></button><button type="button" class="tl" aria-pressed="false"><b>Google Visibility</b><small>Show up on Search &amp; Maps</small></button><button type="button" class="tl" aria-pressed="false"><b>Social Media</b><small>One consistent brand</small></button><button type="button" class="tl" aria-pressed="false"><b>Presentations &amp; Pitches</b><small>Decks that win meetings</small></button><button type="button" class="tl" aria-pressed="false"><b>Website Care</b><small>Updates, fixes, backups</small></button></div><!--/work-->
+    <p class="smp">Samples for Dehleez, a furniture maker we made up.</p>
    </article>
    <article class="card g rv">
     <span class="tg">For eligible suppliers</span>
     <h3>GeM &amp; Tender Support</h3>
     <p>Explore government procurement opportunities with the right support.</p>
     <ol class="tml" id="gl"></ol>
-    <p class="nt"><svg class="i"><use href="assets/icons.svg#i-info"/></svg>GeM &amp; Tender support is for eligible businesses, manufacturers and suppliers only.</p>
+    <p class="nt"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-info"/></svg>GeM &amp; Tender support is for eligible businesses, manufacturers and suppliers only.</p>
    </article>
   </div>
  </div>
@@ -124,21 +127,21 @@
 
 <section class="who band" id="who">
  <div class="wrap">
-  <div class="sh rv"><div><span class="eyebrow"><i></i>Who we work with</span><h2 style="margin-top:12px">People who <span class="o">make things happen.</span></h2></div><p class="lead">We support a diverse range of businesses and professionals.</p></div>
+  <div class="sh rv"><div><h2>People who make things happen</h2></div><p class="lead">We support a diverse range of businesses and professionals.</p></div>
   <div class="wg" id="wl"></div>
  </div>
 </section>
 
 <section class="app band" id="approach">
  <div class="wrap">
-  <div class="sh rv"><div><span class="eyebrow"><i></i>Our approach</span><h2 style="margin-top:12px">Ek kadam <span class="o">upar.</span></h2></div><p class="lead">Three steps, each one higher than the last. You always know what happens next.</p></div>
+  <div class="sh rv"><div><h2>Ek kadam <span class="o">upar.</span></h2></div><p class="lead">Three steps, each one higher than the last. You always know what happens next.</p></div>
   <div class="climb rv">
    <div class="graph" aria-hidden="true">
     <svg viewBox="0 0 1000 180" preserveAspectRatio="none">
      <defs><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8AB6E8" stop-opacity=".45"/><stop offset="1" stop-color="#8AB6E8" stop-opacity="0"/></linearGradient></defs>
      <g stroke="#101B350f" stroke-width="1"><path d="M0 45H1000M0 90H1000M0 135H1000"/></g>
      <path d="M0 172 C 90 168, 120 140, 166 130 S 380 118, 500 92 S 760 60, 833 40 S 960 14, 1000 10 V180 H0Z" fill="url(#gf)"/>
-     <path d="M0 172 C 90 168, 120 140, 166 130 S 380 118, 500 92 S 760 60, 833 40 S 960 14, 1000 10" fill="none" stroke="#F28C28" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+     <path data-line d="M0 172 C 90 168, 120 140, 166 130 S 380 118, 500 92 S 760 60, 833 40 S 960 14, 1000 10" fill="none" stroke="#F28C28" stroke-width="4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
     </svg>
     <span class="dot" style="left:16.6%;top:72%"></span>
     <span class="dot" style="left:50%;top:51%"></span>
@@ -146,9 +149,9 @@
     <svg class="rk2"><use href="assets/icons.svg#mark"/></svg>
    </div>
    <div class="steps3">
-    <div class="s3"><span class="ico"><svg class="i"><use href="assets/icons.svg#i-compass"/></svg></span><small>Step one</small><h3>Understand</h3><p>Your business, goals and requirements.</p></div>
-    <div class="s3"><span class="ico"><svg class="i"><use href="assets/icons.svg#i-pen"/></svg></span><small>Step two</small><h3>Plan &amp; Create</h3><p>A clear, practical solution designed for you.</p></div>
-    <div class="s3 top"><span class="ico"><svg class="i"><use href="assets/icons.svg#i-flag"/></svg></span><small>Step three</small><h3>Launch &amp; Support</h3><p>Go live, smoothly, with continued assistance.</p></div>
+    <div class="s3"><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-compass"/></svg></span><small>Step one</small><h3>Understand</h3><p>Your business, goals and requirements.</p></div>
+    <div class="s3"><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-pen"/></svg></span><small>Step two</small><h3>Plan &amp; Create</h3><p>A clear, practical solution designed for you.</p></div>
+    <div class="s3 last"><span class="ico"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-flag"/></svg></span><small>Step three</small><h3>Launch &amp; Support</h3><p>Go live, smoothly, with continued assistance.</p></div>
    </div>
   </div>
  </div>
@@ -156,30 +159,31 @@
 </main>
 
 <footer class="end" id="contact">
+ <img class="pk" src="https://images.unsplash.com/photo-1767286669935-e466c9ebb881?w=1800&q=80&auto=format&fit=crop" alt="" loading="lazy">
  <div class="wrap">
   <div class="top2">
    <div class="rv">
-    <span class="eyebrow" style="color:#a9b6d0"><i></i>Let's talk</span>
+    <span class="eyebrow" style="color:#a9b6d0"><i></i>Let’s talk</span>
     <h2 style="margin-top:14px">Every next step starts with a <span class="o">conversation.</span></h2>
     <p class="ek">Ek kadam upar.</p>
     <div class="acts">
-     <a class="btn b-o" href="contact.html">Get a Quote <svg class="i"><use href="assets/icons.svg#i-arrow"/></svg></a>
+     <a class="btn b-o" href="contact.html">Get a Quote <svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></a>
      <!-- TODO: put the real WhatsApp number in place of 91XXXXXXXXXX -->
-     <a class="btn b-l" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener"><svg class="i"><use href="assets/icons.svg#i-chat"/></svg>Chat on WhatsApp</a>
+     <a class="btn b-l" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg>Chat on WhatsApp</a>
     </div>
    </div>
    <div class="cc rv">
-    <div><span class="ic2"><svg class="i"><use href="assets/icons.svg#i-mail"/></svg></span><span><small>Email</small><b>hello@anorika.in</b></span><button type="button" id="cp">Copy</button></div>
-    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener"><span class="ic2"><svg class="i"><use href="assets/icons.svg#i-chat"/></svg></span><span><small>WhatsApp</small><b>+91 XXXXX XXXXX</b></span><svg class="i go"><use href="assets/icons.svg#i-arrow"/></svg></a>
-    <div><span class="ic2"><svg class="i"><use href="assets/icons.svg#i-pin"/></svg></span><span><small>Based in</small><b>Delhi, India</b></span></div>
+    <div><span class="ic2"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-mail"/></svg></span><span><small>Email</small><b>hello@anorika.in</b></span><button type="button" id="cp">Copy</button></div>
+    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener"><span class="ic2"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-chat"/></svg></span><span><small>WhatsApp</small><b>+91 XXXXX XXXXX</b></span><svg class="i go" aria-hidden="true"><use href="assets/icons.svg#i-arrow"/></svg></a>
+    <div><span class="ic2"><svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-pin"/></svg></span><span><small>Based in</small><b>Delhi, India</b></span></div>
    </div>
   </div>
   <div class="fl2">
    <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="assets/icons.svg#markw"/></svg><span><b>ANORIKA</b><small>DIGITAL SOLUTIONS</small></span></a>
     <p>Digital solutions and practical business support for businesses, professionals and emerging brands.</p></div>
-   <div><h4>Quick Links</h4><ul><li><a href="#top">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-   <div><h4>Our Services</h4><ul><li><a href="services.html">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li><li><a href="services.html">Branding &amp; Content</a></li><li><a href="services.html">Website Care</a></li></ul></div>
-   <div><h4>Get in Touch</h4><ul><li>hello@anorika.in</li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
+   <div><h3>Quick Links</h3><ul><li><a href="#top">Home</a></li><li><a href="services.html">Services</a></li><li><a href="approach.html">Our Approach</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+   <div><h3>Our Services</h3><ul><li><a href="services.html">Digital Solutions</a></li><li><a href="services.html#gem">GeM &amp; Tender Support</a></li><li><a href="services.html">Branding &amp; Content</a></li><li><a href="services.html">Website Care</a></li></ul></div>
+   <div><h3>Get in Touch</h3><ul><li><a href="mailto:hello@anorika.in">hello@anorika.in</a></li><li>+91 XXXXX XXXXX</li><li>Delhi, India</li></ul></div>
   </div>
   <div class="wm" aria-hidden="true">ANORIKA</div>
   <div class="bt2"><span>© 2026 Anorika Digital Solutions · Ek kadam upar.</span><span>Photos: Unsplash</span></div>
@@ -188,18 +192,16 @@
 
 <script>
 {
-const $=id=>document.getElementById(id),ic=n=>`<svg class="i"><use href="assets/icons.svg#i-${n}"/></svg>`;
+const $=id=>document.getElementById(id),ic=n=>`<svg class="i" aria-hidden="true"><use href="assets/icons.svg#i-${n}"/></svg>`;
 const U=(id,w)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=80&auto=format&fit=crop`;
 const amp=s=>s.replace(/&/g,'&amp;');
 
 // services
-$('dl').innerHTML=[['globe','Websites','Fast, mobile-first sites'],['book','Catalogues & Product Profiles','Share in one tap'],['search','Google Visibility','Show up on Search & Maps'],['social','Social Media','One consistent brand'],['pres','Presentations & Pitches','Decks that win meetings'],['care','Website Care','Updates, fixes, backups']]
- .map(([i,t,e])=>`<div class="tl"><span>${ic(i)}</span><b>${amp(t)}</b><small>${amp(e)}</small></div>`).join('');
 $('gl').innerHTML=[['clip','Registration Assistance','Get set up on GeM correctly'],['find','Tender Discovery','Find tenders that fit what you make'],['doc','Eligibility & Documentation','Know what is needed, have it ready'],['award','Bid Support','Submit a clear, complete bid']]
  .map(([i,t,e])=>`<li><span>${ic(i)}</span><div><b>${amp(t)}</b><small>${e}</small></div></li>`).join('');
 
 // who: photo cards
-const who=[['Manufacturers & Suppliers','Factories, workshops, traders','1742280922931-596638dfd3a5'],['MSMEs & Local Businesses','Shops, services, local brands','1766716946038-7da5ad2b5f27'],['Startups & New Ventures','From idea to first customers','1725131481715-f0aa4357665d'],['Professionals & Consultants','Doctors, CAs, architects, coaches','1770626899426-baed57609a30'],['Product Brands & D2C','Packaging to product pages','1617825295690-28ae56c56135'],['Creators & Personal Brands','A home base beyond social','1624610806209-82a4cbb4339a']];
+const who=[['Manufacturers & Suppliers','Factories, workshops, traders','1742280922931-596638dfd3a5'],['MSMEs & Local Businesses','Shops, services, local brands','1785216346524-38260d16f87f'],['Startups & New Ventures','From idea to first customers','1725131481715-f0aa4357665d'],['Professionals & Consultants','Doctors, CAs, architects, coaches','1770626899426-baed57609a30'],['Product Brands & D2C','Packaging to product pages','1617825295690-28ae56c56135'],['Creators & Personal Brands','A home base beyond social','1624610806209-82a4cbb4339a']];
 $('wl').innerHTML=who.map(([h,s,id])=>`<article class="wc"><img src="${U(id,500)}" alt="" loading="lazy"><div><b>${amp(h)}</b><small>${s}</small></div></article>`).join('');
 
 // search stage: types example searches, shows the business on top
@@ -235,7 +237,7 @@ async function loop(){
   k++;
  }
 }
-const takeOver=()=>{if(stop)return;stop=true;clearTimeout(timer);sb.classList.remove('typing')};
+const takeOver=()=>{if(stop)return;stop=true;clearTimeout(timer);sb.classList.remove('typing');res.setAttribute('aria-live','polite')};
 q.addEventListener('focus',()=>{takeOver();q.select()});
 q.addEventListener('input',()=>{const v=q.value.trim();if(v)show(ex[0],v)});
 qs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;takeOver();const x=ex[b.dataset.k];q.value=x.q;show(x)});
@@ -247,7 +249,6 @@ const lit=n=>{pins.forEach(p=>p.classList.toggle('on',p.dataset.n===n));ann.forE
 ann.forEach(a=>{a.addEventListener('pointerenter',()=>lit(a.dataset.n));a.addEventListener('pointerleave',()=>lit(''))});
 // copy email
 $('cp').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('hello@anorika.in');e.target.textContent='Copied'}catch{e.target.textContent='hello@anorika.in'}setTimeout(()=>e.target.textContent='Copy',1800)});
-document.querySelector('details.mm').addEventListener('click',e=>{if(e.target.tagName==='A')e.currentTarget.open=false});
 }
 </script>
 </body>
